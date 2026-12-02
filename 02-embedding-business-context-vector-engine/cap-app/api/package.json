@@ -19,7 +19,7 @@
         "@sap/cloud-sdk-vdm-maintenance-order-service": "^2.1.0",
         "@sap/xsenv": "^4.0.0",
         "@sap/xssec": "^3.3.4",
-        "axios": "^1.5.0",
+        "axios": "^1.21.1",
         "cfenv": "^1",
         "combined-stream": "^1.0.8",
         "cors": "^2.8.5",
