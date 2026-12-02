@@ -40,7 +40,7 @@
         "@prettier/plugin-xml": "^3.2.1",
         "@sap/approuter": "^14.3.4",
         "@sap/cds-common-content": "1.0.1",
-        "@sap/cds-dk": "^7.2.0",
+        "@sap/cds-dk": "^9.9.8",
         "@sap/html5-app-deployer": "^7.6.2",
         "@sap/html5-repo-mock": "^2.1.1",
         "@sap/ux-specification": "^1.120.15",
