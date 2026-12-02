@@ -7,7 +7,7 @@
     "private": true,
     "dependencies": {
         "@sap-cloud-sdk/connectivity": "^3.2.0",
-        "@sap-cloud-sdk/generator": "^3.4.0",
+        "@sap-cloud-sdk/generator": "^3.26.4",
         "@sap-cloud-sdk/http-client": "^3.2.0",
         "@sap-cloud-sdk/odata-v4": "^3.12.0",
         "@sap-cloud-sdk/openapi": "^3.2.0",
@@ -25,7 +25,7 @@
         "cors": "^2.8.5",
         "express": "^4",
         "hdb": "^0.19.7",
-        "langchain": "^0.0.153",
+        "langchain": "^1.6.9",
         "module-alias": "^2.2.3",
         "moment": "^2.30.1",
         "node-fetch": "^2.6.7",
