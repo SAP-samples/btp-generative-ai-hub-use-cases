@@ -2,6 +2,9 @@
 [![License: Apache2](https://img.shields.io/badge/License-Apache2-green.svg)](https://opensource.org/licenses/Apache-2.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/SAP-samples/btp-generative-ai-hub-use-cases)](https://api.reuse.software/info/github.com/SAP-samples/btp-generative-ai-hub-use-cases)
 
+# ATTETION
+> All `package.json` and `package-lock.json` files in this repository have been renamed to `package.txt` and `package-lock.txt`. After cloning the content, please rename them back to their original names and run an `npm audit fix --force` after `npm install`.
+
 ## Description
 This repository includes a list of sample code about various use cases with SAP BTP, which are presented during the [SAP BTP AI Foundation Use Cases series](https://partneredge.sap.com/en/library/education/products/btp/build/e_ep_use-cases_ai-foundation.html). Each numbered folder you see in the structure is comprised by the code presented on an individual session. And each folder represents a completed runnable project about an use case with SAP BTP. To run a specific project, please kindly follow the README.md within its folder. <br/>
 Use Case | Description | SAP BTP Services | Blog Post
